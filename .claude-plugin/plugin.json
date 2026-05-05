@@ -1,0 +1,8 @@
+{
+  "name": "choir-discord",
+  "version": "0.1.0",
+  "description": "Bridge Discord into a choir peer for CC↔Discord routing",
+  "author": { "name": "mercurai" },
+  "keywords": ["choir", "discord", "adapter"],
+  "repository": "https://github.com/mercurai/choir"
+}
